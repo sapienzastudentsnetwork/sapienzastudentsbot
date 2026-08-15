@@ -10,6 +10,8 @@ The bot is available on Telegram as [@SapienzaStudentsBot](https://t.me/Sapienza
 
 Students can use its guided menus to browse categories and subcategories, find groups relevant to their studies, and join them without having to search through scattered invite links. Group administrators can add the bot to the groups they manage and, after granting the required permissions, request that a group be indexed in the most appropriate category.
 
+Bot administrators can also create localized custom links, reuse them across multiple categories, and display them either in group lists or as category buttons.
+
 This repository contains the code and instance-specific customizations used by Sapienza Students Bot. It is a fork of [Telegram Groups Indexer Bot](https://github.com/matypist/tgroupsindexerbot), the reusable core project on which the service is based.
 
 ## Relationship with Telegram Groups Indexer Bot
